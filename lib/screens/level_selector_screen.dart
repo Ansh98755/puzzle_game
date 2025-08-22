@@ -15,7 +15,7 @@ class LevelSelectorScreen extends StatelessWidget {
       appBar: AppBar(
         title: Text(
           "Select Level",
-          style: GoogleFonts.quicksand(fontSize: 24, color: Colors.white),
+          style: GoogleFonts.quicksand(color: Colors.white, fontWeight: FontWeight.bold),
         ),
         centerTitle: true,
         backgroundColor: Colors.transparent,
